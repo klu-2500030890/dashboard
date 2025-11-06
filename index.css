@@ -1,0 +1,84 @@
+html, body{
+    margin:0;
+    height: 100%;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 10pt;
+    background: white;
+}
+section{
+    height: 100%;
+    display: grid;
+    grid-template-rows: 50px auto 30px;
+    grid-template-columns: 200px auto;
+
+}
+section .header{
+    background: linear-gradient(90deg,#f43b47,#453a94);
+    grid-column: 1 / span 2;
+    line-height: 50px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+section .menu{
+    background: #372e80;
+    color: white;
+   float: left;
+}
+section .workspace{
+    background: black;
+}
+section .footer{
+    background: linear-gradient(90deg,#f43b47,#453a94);
+    grid-column: 1 / span 2;
+    font-size: 8pt;
+    line-height: 30px;
+    color: white;
+    text-align: center;
+}
+section .header .logo{
+    margin-left: 10px;
+    font-size: 14pt;
+    font-weight: bold;
+}
+section .header .userinfo img{
+    margin-right: 10px;
+    display: flex;
+    align-items:center;
+}
+section .header .userinfo img:hover{
+    cursor: pointer;
+    opacity: 0.7 ;
+}
+section .menu nav{
+    height: 100%;
+    overflow: auto;
+}
+section .menu nav ul{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+section .menu nav ul li{
+    height: 40px;
+    margin-top: 2px;
+    border-left: 5px solid transparent;
+    padding-left: 5px;
+    line-height: 40px;
+    display: flex;
+    align-items: center;
+  
+}
+section .menu ul li img{
+    height: 16px;
+    margin-right: 10px;
+}
+section .menu nav ul li.active,
+section .menu nav ul li:hover{
+    cursor: pointer;
+    background:#453a94;
+    border-left:5px solid dodgerblue ;
+    color: whitesmoke;
+}
